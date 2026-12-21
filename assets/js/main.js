@@ -60,7 +60,7 @@
       if (remaining <= 0) {
         countdown.classList.add("is-complete");
         if (status) {
-          status.textContent = "Voyage 4713 is underway or complete. Bon voyage.";
+          status.textContent = "This March 2027 sailing is underway or complete. Bon voyage.";
         }
         Object.keys(units).forEach(function (key) {
           if (units[key]) units[key].textContent = "00";

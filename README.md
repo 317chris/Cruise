@@ -1,6 +1,6 @@
-# Star Princess Voyage 4713
+# Star Princess Eastern Caribbean
 
-Static GitHub Pages site for **Star Princess — Voyage 4713**, a 7-night Eastern Caribbean round trip from Fort Lauderdale, March 20–27, 2027.
+Static GitHub Pages site for **Star Princess — 7-Night Eastern Caribbean**, a round trip from Fort Lauderdale, March 20–27, 2027.
 
 The site is plain HTML, CSS, and a small amount of vanilla JavaScript. There is no build step. All internal links and asset paths are relative, so the same files work at `/` and at `/Cruise/`.
 
