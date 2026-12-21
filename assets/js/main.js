@@ -37,6 +37,27 @@
     });
   }
 
+  document.querySelectorAll("[data-youtube-id]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var id = button.getAttribute("data-youtube-id");
+      var title = button.getAttribute("data-youtube-title") || "YouTube video";
+      var frame = button.closest(".video-frame");
+      if (!id || !frame) return;
+
+      var iframe = document.createElement("iframe");
+      iframe.src =
+        "https://www.youtube-nocookie.com/embed/" +
+        encodeURIComponent(id) +
+        "?autoplay=1";
+      iframe.title = title;
+      iframe.allow =
+        "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      iframe.allowFullscreen = true;
+      iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+      frame.replaceChildren(iframe);
+    });
+  });
+
   if (countdown) {
     var target = new Date(countdown.getAttribute("data-countdown"));
     var units = {
