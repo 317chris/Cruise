@@ -41,6 +41,10 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000/`. To mimic the project-site path, you can also serve the parent directory and open `http://localhost:8000/Cruise/`.
 
+## Updating the site
+
+Whenever any page on the site is updated, refresh the `<!-- LAST_UPDATED_START -->` block in `index.html`. Set the `<time>` stamp to the current US Eastern date and time, and rewrite the brief summary so visitors can see what changed.
+
 ## Notes
 
 This is an independent planning guide. Confirm schedules, berths, and onboard details with Princess Cruises and your boarding documents.
