@@ -765,11 +765,70 @@ tbody tr:nth-child(even) {
 }
 
 .flavor-panel h3,
-.plan-grid h3 {
+.plan-grid h3,
+.beer-panel h3 {
   font-family: var(--font-display);
   color: var(--navy);
   font-size: 1.4rem;
   margin: 0 0 0.6rem;
+}
+
+.beer-panel {
+  margin-top: 1rem;
+}
+
+.beer-panel h3 {
+  margin-bottom: 0.35rem;
+}
+
+.beer-kicker {
+  margin: 0 0 0.9rem;
+  color: var(--muted);
+}
+
+.beer-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.beer-list li {
+  background: var(--sand);
+  border: 1px solid var(--sand-deep);
+  border-radius: var(--radius-sm);
+  padding: 0.8rem 0.95rem;
+}
+
+.beer-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.7rem;
+  margin: 0 0 0.25rem;
+}
+
+.beer-name strong {
+  color: var(--navy);
+}
+
+.beer-abv {
+  color: var(--ocean);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.beer-list p,
+.beer-where {
+  margin: 0;
+  color: var(--muted);
+}
+
+.beer-where strong {
+  color: var(--navy);
 }
 
 .chip-list {
@@ -970,7 +1029,8 @@ tbody tr:nth-child(even) {
   .food-grid,
   .video-grid,
   .plan-grid,
-  .tip-grid {
+  .tip-grid,
+  .beer-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
