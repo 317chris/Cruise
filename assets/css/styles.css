@@ -773,6 +773,63 @@ tbody tr:nth-child(even) {
   margin: 0 0 0.6rem;
 }
 
+.laundry-block + .laundry-block,
+.laundry-block + .laundry-subhead,
+.laundry-subhead + .laundry-block {
+  margin-top: 1.2rem;
+}
+
+.laundry-block h3,
+.laundry-subhead h2 {
+  font-family: var(--font-display);
+  color: var(--navy);
+}
+
+.laundry-block h3 {
+  font-size: 1.4rem;
+  margin: 0 0 0.6rem;
+}
+
+.laundry-label {
+  margin: 0 0 0.55rem;
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.laundry-costs {
+  margin: 1rem 0;
+}
+
+.laundry-block .split {
+  margin: 1rem 0 1.2rem;
+}
+
+.rate-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.rate-table table {
+  min-width: 0;
+}
+
+.rate-table caption {
+  caption-side: top;
+  text-align: left;
+  padding: 0.95rem 1rem 0.7rem;
+  color: var(--navy);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.rate-table th:last-child,
+.rate-table td:last-child {
+  text-align: right;
+  white-space: nowrap;
+  width: 5.5rem;
+}
+
 .beer-panel {
   margin-top: 1rem;
 }
@@ -1030,7 +1087,8 @@ tbody tr:nth-child(even) {
   .video-grid,
   .plan-grid,
   .tip-grid,
-  .beer-list {
+  .beer-list,
+  .rate-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -1070,6 +1128,10 @@ tbody tr:nth-child(even) {
 
   .spec-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .laundry-costs {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
   .venue-grid {
