@@ -10,6 +10,19 @@
     node.textContent = String(new Date().getFullYear());
   });
 
+  function scrollToCurrentHash() {
+    var id = window.location.hash ? window.location.hash.slice(1) : "";
+    var target = id ? document.getElementById(id) : null;
+    if (!target) return;
+    target.scrollIntoView();
+  }
+
+  window.addEventListener("hashchange", scrollToCurrentHash);
+  window.addEventListener("load", scrollToCurrentHash);
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(scrollToCurrentHash);
+  }
+
   function setNavOpen(isOpen) {
     if (!navToggle || !nav) return;
     navToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
