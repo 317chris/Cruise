@@ -775,17 +775,40 @@ tbody tr:nth-child(even) {
 
 .laundry-block + .laundry-block,
 .laundry-block + .laundry-subhead,
-.laundry-subhead + .laundry-block {
+.laundry-subhead + .laundry-block,
+.preteen-block + .preteen-block,
+.preteen-block + .preteen-subhead,
+.preteen-subhead + .preteen-block {
   margin-top: 1.2rem;
 }
 
+.page-jump {
+  padding: 1.1rem 0 0;
+}
+
+.page-jump .chip-list {
+  margin-bottom: 0;
+}
+
+.page-jump a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page-jump a:hover {
+  color: var(--ocean);
+}
+
 .laundry-block h3,
-.laundry-subhead h2 {
+.laundry-subhead h2,
+.preteen-block h3,
+.preteen-subhead h2 {
   font-family: var(--font-display);
   color: var(--navy);
 }
 
-.laundry-block h3 {
+.laundry-block h3,
+.preteen-block h3 {
   font-size: 1.4rem;
   margin: 0 0 0.6rem;
 }
@@ -811,6 +834,14 @@ tbody tr:nth-child(even) {
 
 .rate-table table {
   min-width: 0;
+}
+
+.preteen-clubs {
+  margin: 1rem 0;
+}
+
+.preteen-clubs .venue h3 {
+  margin-bottom: 0.35rem;
 }
 
 .rate-table caption {
